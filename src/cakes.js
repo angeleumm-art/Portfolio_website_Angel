@@ -11,7 +11,7 @@ export const cakes = [
       { label: '6"', price: '$120' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Chocolate'],
+    flavors: ['Chocolate', 'Earl Grey (+$10)'],
     fillings: [
       'Soft Cream',
       'Strawberries +$5',
@@ -31,7 +31,7 @@ export const cakes = [
       { label: '6"', price: '$120' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Nami Matcha', 'Vanilla'],
+    flavors: ['Nami Matcha', 'Vanilla', 'Earl Grey (+$10)'],
     shapes: ['Round', 'Heart'],
     fillings: [],
   },
@@ -46,7 +46,7 @@ export const cakes = [
       { label: '6"', price: '$105' },
       { label: '8"', price: '$115' },
     ],
-    flavors: ['Chocolate'],
+    flavors: ['Chocolate', 'Earl Grey (+$10)'],
     shapes: ['Round', 'Heart'],
     fillings: [
       'Soft Cream',
@@ -74,7 +74,7 @@ export const cakes = [
       { label: '6"', price: '$125' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round', 'Heart'],
     fillings: [
       'Soft Cream',
@@ -91,12 +91,22 @@ export const cakes = [
     detail: 'Soft cream cake dusted with Nami matcha and fresh strawberries',
     price: 'from $120',
     image: '/images/cake-strawberry-matcha.jpg',
+    images: [
+      '/images/cake-strawberry-matcha.jpg',
+      '/images/cake-strawberry-matcha-2.jpg',
+      '/images/cake-strawberry-matcha-3.jpg',
+    ],
+    photoCaptions: [
+      'Cake in photo shown is a 6" heart',
+      'Cake in photo shown is a 6" heart with matcha soft cream',
+      'Cakes in photo shown are 6" hearts with soft cream and matcha soft cream',
+    ],
     photoCaption: 'Cake in photo shown is a 6" heart',
     sizes: [
       { label: '6"', price: '$120' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Vanilla', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Soft Cream',
       'Strawberries +$5',
@@ -116,7 +126,7 @@ export const cakes = [
       { label: '6"', price: '$130' },
       { label: '8"', price: '$140' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Soft Cream',
       'Strawberries +$5',
@@ -147,7 +157,7 @@ export const cakes = [
       { label: '8"', price: '$145' },
       { label: '10"', price: '$160' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round', 'Heart'],
     fillings: [
       'Classic Sweet Cream',
@@ -212,7 +222,7 @@ export const cakes = [
       { label: '6"', price: '$135' },
       { label: '8"', price: '$145' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round'],
     fillings: [
       'Soft Cream',
@@ -234,7 +244,7 @@ export const cakes = [
       { label: '6"', price: '$135' },
       { label: '8"', price: '$145' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round'],
     fillings: [
       'Classic Sweet Cream',
@@ -256,7 +266,7 @@ export const cakes = [
       { label: '6"', price: '$140' },
       { label: '8"', price: '$145' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round', 'Square'],
     shapesBySize: {
       '6"': ['Round'],
@@ -283,7 +293,7 @@ export const cakes = [
       { label: '6"', price: '$130' },
       { label: '8"', price: '$140' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Soft Cream',
       'Strawberries +$5',
@@ -303,7 +313,7 @@ export const cakes = [
       { label: '6"', price: '$125' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Vanilla'],
+    flavors: ['Vanilla', 'Earl Grey (+$10)'],
     shapes: ['Round'],
     fillings: [
       'Classic Sweet Cream',
@@ -324,7 +334,7 @@ export const cakes = [
       { label: '6"', price: '$125' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Classic Sweet Cream',
       'Strawberries +$5',
@@ -344,7 +354,7 @@ export const cakes = [
       { label: '6"', price: '$125' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Classic Sweet Cream',
       'Strawberries +$5',
@@ -364,7 +374,7 @@ export const cakes = [
       { label: '6"', price: '$125' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Classic Sweet Cream',
       'Strawberries +$5',
@@ -388,7 +398,7 @@ export const cakes = [
       { label: '6"', price: '$125' },
       { label: '8"', price: '$140' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Classic Sweet Cream',
       'Strawberries +$5',
@@ -405,7 +415,7 @@ export const cakes = [
     image: '/images/cake-for-life.jpg',
     photoCaption: 'Cake in photo shown is two-tier',
     sizes: [{ label: 'Two-tier', price: '$175' }],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round'],
     fillings: [
       'Classic Sweet Cream',
@@ -417,7 +427,7 @@ export const cakes = [
   },
   {
     slug: 'burgundy-bloom',
-    name: 'Burgundy Bloom',
+    name: 'Burgundy Blooms',
     detail: 'Classic sweet cream cake with spiral and topped with deep burgundy florals',
     price: 'from $130',
     image: '/images/cake-burgundy-bloom.jpg',
@@ -427,7 +437,7 @@ export const cakes = [
       { label: '6"', price: '$130' },
       { label: '8"', price: '$140' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round'],
     fillings: [
       'Classic Sweet Cream',
@@ -448,7 +458,7 @@ export const cakes = [
       { label: '6"', price: '$120' },
       { label: '8"', price: '$130' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round', 'Heart'],
     fillings: [
       'Classic Sweet Cream',
@@ -474,7 +484,7 @@ export const cakes = [
       { label: '6"', price: '$125' },
       { label: '8"', price: '$135' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     fillings: [
       'Classic Sweet Cream',
       'Strawberries +$5',
@@ -496,7 +506,7 @@ export const cakes = [
       { label: '6"', price: '$135' },
       { label: '8"', price: '$145' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round'],
     fillings: [
       'Classic Sweet Cream',
@@ -514,7 +524,7 @@ export const cakes = [
     image: '/images/cake-raspberry-cupcakes.jpg',
     photoCaption: '',
     sizes: [{ label: '1 dozen (12 cupcakes)', price: '$80' }],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: [],
     fillings: [
       'Soft Cream',
@@ -601,7 +611,7 @@ export const cakes = [
       { label: 'Two-tier', price: '$175' },
       { label: 'Three-tier', price: 'DM/message us', note: 'Message us for three-tier pricing' },
     ],
-    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)'],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
     shapes: ['Round', 'Heart', 'Dome', 'Square', 'Rectangle'],
     creams: [
       'Soft Cream',

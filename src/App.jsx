@@ -55,7 +55,7 @@ function App() {
     {
       image: '/images/cake-burgundy-bloom.jpg',
       slug: 'burgundy-bloom',
-      name: 'Burgundy Bloom',
+      name: 'Burgundy Blooms',
     },
     {
       image: '/images/cake-coquette-bows.jpg',

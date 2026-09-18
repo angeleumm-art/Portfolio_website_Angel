@@ -14,6 +14,7 @@ const SIZES = [
 const FLAVORS = [
   'Vanilla',
   'Matcha (+$10)',
+  'Earl Grey (+$10)',
 ]
 const FILLINGS = [
   'Soft Cream',
