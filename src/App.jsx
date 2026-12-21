@@ -35,6 +35,11 @@ function App() {
       name: 'Raspberry Fields',
     },
     {
+      image: '/images/cake-raspberry-love.jpg',
+      slug: 'raspberry-love',
+      name: 'Raspberry Love',
+    },
+    {
       image: '/images/cake-spring-anthuriums.jpg',
       slug: 'spring-anthuriums',
       name: 'Spring Anthuriums',

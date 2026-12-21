@@ -168,6 +168,27 @@ export const cakes = [
     ],
   },
   {
+    slug: 'raspberry-love',
+    name: 'Raspberry Love',
+    detail: 'Classic sweet cream cake fully covered in fresh raspberries, tied with a red bow',
+    price: 'from $130',
+    image: '/images/cake-raspberry-love.jpg',
+    photoCaption: 'Cake in photo shown is a 6" dome',
+    sizes: [
+      { label: '6"', price: '$130' },
+      { label: '8"', price: '$145' },
+    ],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Earl Grey (+$10)'],
+    shapes: ['Dome'],
+    fillings: [
+      'Classic Sweet Cream',
+      'Strawberries +$5',
+      'Raspberries +$5',
+      'Mixed Berries (strawberries, raspberries, & blueberries) +$5',
+      'Nutella +$5',
+    ],
+  },
+  {
     slug: 'spring-florals',
     name: 'Spring Florals',
     detail: 'Tall classic sweet cream cake topped with fresh spring flowers',
