@@ -46,6 +46,16 @@ function App() {
       name: 'Raspberry Love',
     },
     {
+      image: '/images/cake-strawberry-snow.jpg',
+      slug: 'strawberry-snow',
+      name: 'Strawberry Snow',
+    },
+    {
+      image: '/images/cake-christmas-wreath.jpg',
+      slug: 'christmas-wreath',
+      name: 'Christmas Wreath',
+    },
+    {
       image: '/images/cake-spring-anthuriums.jpg',
       slug: 'spring-anthuriums',
       name: 'Spring Anthuriums',
@@ -122,13 +132,13 @@ function App() {
           <div className="hero-photo-row">
             <Link to="/order" className="hero-photo-band">
               <img
-                src="/images/cover-christmas.jpg"
-                alt="Angelle with a Christmas wreath cake and a gift-box cake tied with red bows"
+                src="/images/cover-christmas-center.jpg"
+                alt="Guest in a red sweater with a strawberry cake at a marble counter"
                 className="hero-invite-image"
               />
               <img
-                src="/images/cover-christmas-center.jpg"
-                alt="Guest in a red sweater with a strawberry cake at a marble counter"
+                src="/images/cover-christmas.jpg"
+                alt="Angelle with a Christmas wreath cake and a gift-box cake tied with red bows"
                 className="hero-invite-image"
               />
               <img
@@ -136,7 +146,7 @@ function App() {
                 alt="Raspberry Love cake with a red bow and a candle"
                 className="hero-invite-image"
               />
-              <span className="hero-order-btn">Order Now</span>
+              <span className="hero-order-btn">Order our holiday cakes now</span>
             </Link>
           </div>
         </div>
@@ -167,49 +177,6 @@ function App() {
             aria-label={`Order ${item.name}`}
           />
         ))}
-      </section>
-
-      <section className="story section about-page">
-        <div className="about-copy">
-          <h2>About Angelle Sucre</h2>
-          <p>
-            Angelle Sucre specializes in vintage floral soft cream cakes that blend aesthetic
-            trends with French and Korean flavors. Angelle Sucre means Sweet Angel, and we hope
-            to inspire others to &ldquo;be a sweet angel.&rdquo;
-          </p>
-          <p>
-            My journey began with birthday cakes I baked for my family and
-            friends toward the end of high school. That passion led me to decorate cakes
-            at Paris Baguette and most recently completed my pastry internship at Jungsik,
-            a three-Michelin-star restaurant in New York City. Through every step,
-            I&apos;ve found the greatest joy in sharing my love for baking and creating
-            meaningful moments for others through cakes. I&apos;m so grateful to SMU, the
-            Dallas community, and everyone around the world for supporting this journey,
-            and I can&apos;t wait to share what&apos;s next!
-          </p>
-          <p className="about-signoff">
-            With love always,
-            <br />
-            Angelle &lt;3
-            <br />
-            <a
-              className="about-handle"
-              href="https://instagram.com/angelhhae"
-              target="_blank"
-              rel="noreferrer"
-            >
-              @angelhhae
-            </a>
-          </p>
-        </div>
-
-        <aside className="sweet-angel-cloud" aria-label="Be a sweet angel">
-          <img
-            src="/images/be-a-sweet-angel.png"
-            alt="be a sweet angel"
-            className="sweet-angel-image"
-          />
-        </aside>
       </section>
 
       <section id="gallery" className="section">
