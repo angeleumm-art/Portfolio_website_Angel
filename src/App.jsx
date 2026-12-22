@@ -13,14 +13,14 @@ function App() {
 
   const holidayCakes = [
     {
-      image: '/images/holiday-gallery-1.jpg',
-      slug: 'matcha-christmas-tree',
-      name: 'Matcha Christmas Tree and Pearl Princess cakes',
-    },
-    {
       image: '/images/holiday-gallery-2.jpg',
       slug: 'raspberry-love',
       name: 'Raspberry Love and pearl cakes with candles',
+    },
+    {
+      image: '/images/holiday-gallery-1.jpg',
+      slug: 'matcha-christmas-tree',
+      name: 'Matcha Christmas Tree and Pearl Princess cakes',
     },
     {
       image: '/images/holiday-gallery-3.jpg',

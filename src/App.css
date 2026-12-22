@@ -753,7 +753,7 @@
 #gallery .section-title-row {
   width: calc(100vw - 2cm);
   margin-top: 0;
-  margin-bottom: 1cm;
+  margin-bottom: 2cm;
   margin-left: calc(50% - 50vw + 1cm);
   margin-right: calc(50% - 50vw + 1cm);
   justify-content: center;
