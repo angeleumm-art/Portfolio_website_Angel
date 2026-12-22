@@ -749,12 +749,24 @@
 }
 
 #gallery .section-title-row {
+  flex-direction: column;
+  align-items: center;
   width: calc(100vw - 2cm);
   margin-top: 0;
   margin-bottom: 2cm;
   margin-left: calc(50% - 50vw + 1cm);
   margin-right: calc(50% - 50vw + 1cm);
   justify-content: center;
+}
+
+#gallery .section-title-row::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-bottom: 1.1rem;
+  background: var(--accent);
+  opacity: 0.45;
 }
 
 #gallery .section-title-row h2 {
