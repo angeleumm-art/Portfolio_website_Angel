@@ -35,8 +35,8 @@ body {
 }
 
 body.cover-page {
-  --bg: #cc1f3a;
-  --bg-deep: #b01830;
+  --bg: #60100c;
+  --bg-deep: #4a0c09;
   --text: #f7ebe3;
   --muted: #f3c9cc;
   --accent: #ffe4dc;
