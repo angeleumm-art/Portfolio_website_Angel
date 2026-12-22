@@ -154,8 +154,8 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$130' },
-      { label: '8"', price: '$160' },
-      { label: '10"', price: '$160' },
+      { label: '8"', price: '$170' },
+      { label: '10"', price: '$200' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round', 'Heart'],
@@ -750,7 +750,7 @@ export const cakes = [
     sizes: [
       { label: '6"', price: '$110' },
       { label: '8"', price: '$160' },
-      { label: '10"', price: '$150' },
+      { label: '10"', price: '$160' },
       { label: 'Two-tier', price: '$175' },
       { label: 'Three-tier', price: 'DM/message us', note: 'Message us for three-tier pricing' },
     ],
