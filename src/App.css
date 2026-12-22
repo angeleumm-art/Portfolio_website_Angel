@@ -1830,6 +1830,10 @@ body.cover-page .about-founder-band {
   background: var(--bg);
 }
 
+body.cover-page .page-lower {
+  margin-top: 0;
+}
+
 body.cover-page .site-footer {
   background: var(--bg-deep);
   border-top-color: rgba(255, 228, 220, 0.22);
@@ -1839,4 +1843,22 @@ body.cover-page .site-footer {
 body.cover-page .button.primary {
   background: #ffe4dc;
   color: #60100c;
+}
+
+body.cover-page .pinterest-band {
+  background: #fffbe3;
+  margin-top: -1.6rem;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 1.6rem calc(50vw - 50%) 1.6rem;
+}
+
+body.cover-page .pinterest-band .hero-actions {
+  margin-top: 0;
+}
+
+body.cover-page .pinterest-band .button.ghost {
+  background: #ffffff;
+  color: #4d433e;
+  border-color: #d9c8bf;
 }

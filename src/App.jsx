@@ -129,6 +129,7 @@ function App() {
       </section>
 
       <div className="page-lower">
+      <section className="pinterest-band" aria-label="Loved on Pinterest">
       <div className="hero-actions">
         <a
           href="https://www.pinterest.com/angellesucre"
@@ -153,6 +154,7 @@ function App() {
             aria-label={`Order ${item.name}`}
           />
         ))}
+      </section>
       </section>
 
       <section id="gallery" className="section">
