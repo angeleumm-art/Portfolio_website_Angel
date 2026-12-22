@@ -122,18 +122,18 @@ function App() {
           <div className="hero-photo-row">
             <Link to="/order" className="hero-photo-band">
               <img
-                src="/images/picnic-angelle.png"
-                alt="Angelle enjoying a matcha drink on a picnic blanket"
+                src="/images/cover-christmas.jpg"
+                alt="Angelle with a Christmas wreath cake and a gift-box cake tied with red bows"
                 className="hero-invite-image"
               />
               <img
-                src="/images/picnic-cakes.png"
-                alt="Angelle Sucre mini cakes on a picnic table with flowers"
+                src="/images/cover-christmas-center.jpg"
+                alt="Guest in a red sweater with a strawberry cake at a marble counter"
                 className="hero-invite-image"
               />
               <img
-                src="/images/picnic-popup.png"
-                alt="Two friends sharing Angelle Sucre cakes at a picnic"
+                src="/images/cover-christmas-right.jpg"
+                alt="Raspberry Love cake with a red bow and a candle"
                 className="hero-invite-image"
               />
               <span className="hero-order-btn">Order Now</span>
