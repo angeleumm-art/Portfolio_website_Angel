@@ -285,6 +285,10 @@ export const cakes = [
     detail: 'Matcha soft cream cake with holiday sprinkles and a bow',
     price: 'from $140',
     image: '/images/cake-matcha-christmas-tree.jpg',
+    images: [
+      '/images/cake-matcha-christmas-tree.jpg',
+      '/images/cake-tree-and-frosty-pearl.jpg',
+    ],
     photoCaption: 'Cake in photo shown is a 6" dome',
     sizes: [
       { label: '6"', price: '$140' },
@@ -311,6 +315,7 @@ export const cakes = [
     images: [
       '/images/cake-frosty-pearl.jpg',
       '/images/cake-wreath-and-frosty-pearl.jpg',
+      '/images/cake-tree-and-frosty-pearl.jpg',
     ],
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
