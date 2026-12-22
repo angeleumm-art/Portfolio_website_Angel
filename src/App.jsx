@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import BrandMark from './BrandMark'
 import CartNavLink from './CartNavLink'
@@ -5,6 +6,11 @@ import SiteFooter from './SiteFooter'
 import './App.css'
 
 function App() {
+  useEffect(() => {
+    document.body.classList.add('cover-page')
+    return () => document.body.classList.remove('cover-page')
+  }, [])
+
   const gallery = [
     { image: '/images/cake-whimsy-lily.jpg', slug: 'whimsy-lily', name: 'Whimsy Lily' },
     {
@@ -83,7 +89,7 @@ function App() {
   ]
 
   return (
-    <div className="site">
+    <div className="site cover-page">
       <header className="topbar">
         <BrandMark />
         <nav className="top-nav" aria-label="Main sections">

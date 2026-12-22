@@ -5,9 +5,9 @@
   box-sizing: border-box;
 }
 
-/* full-bleed wine band for everything below the hero paragraph */
+/* full-bleed white band for everything below the hero paragraph */
 .page-lower {
-  background: var(--bg);
+  background: #ffffff;
   margin-top: 1.6rem;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
@@ -21,7 +21,7 @@
   position: relative;
   padding-top: 2rem;
   padding-bottom: 2.8rem;
-  background: var(--bg);
+  background: #fffcf6;
 }
 
 .popup-banner {
@@ -50,7 +50,7 @@
   background: var(--bg-deep);
   margin: -1.2rem calc(50% - 50vw) 0;
   padding: 1.2rem calc(50vw - 50% + 1.2rem) 1.2rem;
-  border-bottom: 1px solid rgba(247, 235, 227, 0.18);
+  border-bottom: 1px solid #e8d9c8;
 }
 
 .top-nav {
@@ -225,8 +225,8 @@
 }
 
 .button.primary {
-  background: #f7ebe3;
-  color: #5c1524;
+  background: #fcecef;
+  color: #432125;
 }
 
 .button.ghost {
@@ -807,8 +807,8 @@
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
   padding: 2.4rem calc(50vw - 50% + 1.2rem) 2rem;
-  border-top: 1px solid rgba(247, 235, 227, 0.18);
-  background: var(--bg-deep);
+  border-top: 1px solid #eadfd8;
+  background: #fff9f0;
   color: var(--muted);
 }
 
@@ -963,7 +963,7 @@
   font-weight: 400;
   appearance: none;
   -webkit-appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%23f3d5c4' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%237f5157' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 0.1rem center;
   padding-right: 1.1rem;
@@ -1488,8 +1488,8 @@
   left: 0;
   z-index: 1;
   padding: 0.28rem 0.7rem 0.28rem 0.55rem;
-  background: #7a2233;
-  color: #f7ebe3;
+  background: #faf0b8;
+  color: #5c4a22;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -1530,7 +1530,7 @@
 .shop-inspo-note--notice {
   font-style: normal;
   font-weight: 600;
-  color: #7a2233;
+  color: #7a3d48;
 }
 
 .shop-row {
@@ -1542,7 +1542,7 @@
 }
 
 .shop-price {
-  color: #7a2233;
+  color: #7f5157;
   font-weight: 600;
 }
 
@@ -1711,4 +1711,24 @@
     flex-direction: column;
     align-items: start;
   }
+}
+
+body.cover-page .topbar {
+  border-bottom-color: rgba(255, 228, 220, 0.22);
+}
+
+body.cover-page .page-lower,
+body.cover-page .about-founder-band {
+  background: var(--bg);
+}
+
+body.cover-page .site-footer {
+  background: var(--bg-deep);
+  border-top-color: rgba(255, 228, 220, 0.22);
+  color: var(--muted);
+}
+
+body.cover-page .button.primary {
+  background: #ffe4dc;
+  color: #8b1528;
 }
