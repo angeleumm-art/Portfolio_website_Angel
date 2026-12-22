@@ -232,6 +232,7 @@ export const cakes = [
     images: [
       '/images/cake-christmas-wreath.jpg',
       '/images/cake-wreath-and-cashmere.jpg',
+      '/images/cake-wreath-and-frosty-pearl.jpg',
     ],
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
@@ -307,6 +308,10 @@ export const cakes = [
     detail: 'Classic sweet cream cake with pearls',
     price: 'from $135',
     image: '/images/cake-frosty-pearl.jpg',
+    images: [
+      '/images/cake-frosty-pearl.jpg',
+      '/images/cake-wreath-and-frosty-pearl.jpg',
+    ],
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$135' },
