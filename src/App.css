@@ -749,6 +749,16 @@
   width: calc(100vw - 2cm);
   margin-left: calc(50% - 50vw + 1cm);
   margin-right: calc(50% - 50vw + 1cm);
+  justify-content: center;
+}
+
+#gallery .section-title-row h2 {
+  font-family: 'Pinyon Script', cursive;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--accent);
 }
 
 .holiday-gallery {

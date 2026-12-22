@@ -239,7 +239,7 @@ function App() {
 
       <section id="gallery" className="section">
         <div className="section-title-row">
-          <h2>More of our holiday cakes</h2>
+          <h2>Happy holidays from Angelle</h2>
         </div>
         <div className="holiday-gallery">
           {holidayCakes.map((item) => (
