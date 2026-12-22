@@ -462,11 +462,9 @@
   flex-direction: column;
   align-items: center;
   gap: 0.55rem;
-  margin: 4rem 0 0;
+  margin: 1.8rem auto 0.2rem;
   text-align: center;
-  width: max-content;
-  max-width: none;
-  transform: translateY(-1.5rem);
+  width: 100%;
 }
 
 .about-follow-label {
