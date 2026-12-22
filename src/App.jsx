@@ -38,14 +38,14 @@ function App() {
       name: 'Matcha Christmas Tree and Pearl Princess cakes',
     },
     {
-      image: '/images/holiday-gallery-3.jpg',
-      slug: 'matcha-christmas-tree',
-      name: 'Matcha Christmas Tree and Pearl Princess cakes',
-    },
-    {
       image: '/images/holiday-gallery-4.jpg',
       slug: 'raspberry-love',
       name: 'Raspberry Love cake beside Strawberry Snow',
+    },
+    {
+      image: '/images/holiday-gallery-3.jpg',
+      slug: 'matcha-christmas-tree',
+      name: 'Matcha Christmas Tree and Pearl Princess cakes',
     },
     {
       image: '/images/holiday-gallery-5.jpg',
