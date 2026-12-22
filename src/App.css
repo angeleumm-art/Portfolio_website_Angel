@@ -137,8 +137,9 @@
 .hero-photo-row {
   display: flex;
   gap: 0.8rem;
-  width: 100%;
-  margin: 1rem 0 0.9rem;
+  width: calc(100vw - 2cm);
+  max-width: none;
+  margin: 1rem calc(50% - 50vw + 1cm) 0.9rem;
 }
 
 .hero-photo-band {

@@ -42,4 +42,5 @@ body.cover-page {
   --accent: #ffe4dc;
   background-color: var(--bg);
   color: var(--text);
+  overflow-x: hidden;
 }
