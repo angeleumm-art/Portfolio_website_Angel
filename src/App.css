@@ -759,14 +759,22 @@
   justify-content: center;
 }
 
-#gallery .section-title-row::before {
+#gallery .section-title-row::before,
+#gallery .section-title-row::after {
   content: '';
   display: block;
   width: 100%;
   height: 1px;
-  margin-bottom: 1.1rem;
   background: var(--accent);
   opacity: 0.45;
+}
+
+#gallery .section-title-row::before {
+  margin-bottom: 1.1rem;
+}
+
+#gallery .section-title-row::after {
+  margin-top: 1.1rem;
 }
 
 #gallery .section-title-row h2 {
@@ -1850,7 +1858,7 @@ body.cover-page .pinterest-band {
   margin-top: -1.6rem;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
-  padding: 1.6rem calc(50vw - 50%) 1.6rem;
+  padding: calc(1.6rem + 1cm) calc(50vw - 50%) calc(1.6rem + 1cm);
 }
 
 body.cover-page .pinterest-band .hero-actions {

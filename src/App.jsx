@@ -18,7 +18,7 @@ function App() {
       slug: 'vintage-raspberry',
       name: 'Vintage Raspberry',
     },
-    { image: '/images/cake-spring-florals.jpg', slug: 'spring-florals', name: 'Spring Florals' },
+    { image: '/images/cake-orchids-cream.jpg', slug: 'pearl-princess', name: 'Pearl Princess' },
     {
       image: '/images/cake-strawberry-matcha.jpg',
       slug: 'strawberry-matcha',
