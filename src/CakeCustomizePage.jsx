@@ -9,7 +9,7 @@ import './App.css'
 
 const SIZES = [
   { label: '6"', price: '$110' },
-  { label: '8"', price: '$120' },
+  { label: '8"', price: '$160' },
 ]
 const FLAVORS = [
   'Vanilla',

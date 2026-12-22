@@ -9,7 +9,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" round',
     sizes: [
       { label: '6"', price: '$120' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Chocolate', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -29,7 +29,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" round',
     sizes: [
       { label: '6"', price: '$120' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Nami Matcha', 'Vanilla', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round', 'Heart'],
@@ -44,7 +44,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" round',
     sizes: [
       { label: '6"', price: '$105' },
-      { label: '8"', price: '$115' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Chocolate', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round', 'Heart'],
@@ -72,7 +72,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$125' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round', 'Heart'],
@@ -104,7 +104,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is a 6" heart',
     sizes: [
       { label: '6"', price: '$120' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -124,7 +124,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" round',
     sizes: [
       { label: '6"', price: '$130' },
-      { label: '8"', price: '$140' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -154,7 +154,7 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$130' },
-      { label: '8"', price: '$145' },
+      { label: '8"', price: '$160' },
       { label: '10"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
@@ -201,7 +201,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$130' },
-      { label: '8"', price: '$145' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round', 'Heart'],
@@ -287,6 +287,29 @@ export const cakes = [
     ],
   },
   {
+    slug: 'frosty-pearl',
+    seasonal: true,
+    seasonalOrder: 6,
+    name: 'Frosty Pearl',
+    detail: 'Classic sweet cream cake with vintage swirl piping, pearl accents, and ruffled cream at the base',
+    price: 'from $135',
+    image: '/images/cake-frosty-pearl.jpg',
+    photoCaption: 'Cake in photo shown is a 6" round',
+    sizes: [
+      { label: '6"', price: '$135' },
+      { label: '8"', price: '$150' },
+    ],
+    flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
+    shapes: ['Round', 'Heart'],
+    fillings: [
+      'Classic Sweet Cream',
+      'Strawberries +$5',
+      'Raspberries +$5',
+      'Mixed Berries (strawberries, raspberries, & blueberries) +$5',
+      'Nutella +$5',
+    ],
+  },
+  {
     slug: 'spring-florals',
     name: 'Spring Florals',
     detail: 'Tall classic sweet cream cake topped with fresh spring flowers',
@@ -302,7 +325,7 @@ export const cakes = [
     ],
     sizes: [
       { label: '6"', price: '$130' },
-      { label: '8"', price: '$145' },
+      { label: '8"', price: '$160' },
     ],
     fillings: [
       'Classic Sweet Cream',
@@ -340,7 +363,7 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$135' },
-      { label: '8"', price: '$145' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round'],
@@ -362,7 +385,7 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$135' },
-      { label: '8"', price: '$145' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round'],
@@ -384,7 +407,7 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$140' },
-      { label: '8"', price: '$145' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round', 'Square'],
@@ -411,7 +434,7 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$130' },
-      { label: '8"', price: '$140' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -431,7 +454,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" round',
     sizes: [
       { label: '6"', price: '$125' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round'],
@@ -452,7 +475,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$125' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -472,7 +495,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$125' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -492,7 +515,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" heart',
     sizes: [
       { label: '6"', price: '$125' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -516,7 +539,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$125' },
-      { label: '8"', price: '$140' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -555,7 +578,7 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$130' },
-      { label: '8"', price: '$140' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round'],
@@ -576,7 +599,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$120' },
-      { label: '8"', price: '$130' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round', 'Heart'],
@@ -602,7 +625,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" round',
     sizes: [
       { label: '6"', price: '$125' },
-      { label: '8"', price: '$135' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     fillings: [
@@ -624,7 +647,7 @@ export const cakes = [
     floral: true,
     sizes: [
       { label: '6"', price: '$135' },
-      { label: '8"', price: '$145' },
+      { label: '8"', price: '$160' },
     ],
     flavors: ['Vanilla', 'Chocolate', 'Matcha (+$10)', 'Red Velvet (+$7)', 'Earl Grey (+$7)'],
     shapes: ['Round'],
@@ -726,7 +749,7 @@ export const cakes = [
     photoCaption: 'Cake in photo shown is an 8" round',
     sizes: [
       { label: '6"', price: '$110' },
-      { label: '8"', price: '$120' },
+      { label: '8"', price: '$160' },
       { label: '10"', price: '$150' },
       { label: 'Two-tier', price: '$175' },
       { label: 'Three-tier', price: 'DM/message us', note: 'Message us for three-tier pricing' },
