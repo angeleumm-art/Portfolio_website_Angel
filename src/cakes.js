@@ -229,6 +229,10 @@ export const cakes = [
     detail: 'Classic sweet cream cake with a piped wreath, holiday sprinkles, and a star candle',
     price: 'from $130',
     image: '/images/cake-christmas-wreath.jpg',
+    images: [
+      '/images/cake-christmas-wreath.jpg',
+      '/images/cake-wreath-and-cashmere.jpg',
+    ],
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
       { label: '6"', price: '$130' },
@@ -255,6 +259,7 @@ export const cakes = [
     images: [
       '/images/cake-cashmere-christmas.jpg',
       '/images/cake-cashmere-christmas-2.jpg',
+      '/images/cake-wreath-and-cashmere.jpg',
     ],
     photoCaption: 'Cake in photo shown is a 6" round',
     sizes: [
