@@ -1843,7 +1843,7 @@ body.cover-page .page-lower {
 }
 
 body.cover-page .hero {
-  padding-bottom: calc(1.2rem + 1cm);
+  padding-bottom: calc(1.2rem + 2cm);
 }
 
 body.cover-page .site-footer {
