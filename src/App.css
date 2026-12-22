@@ -137,26 +137,32 @@
 .hero-photo-row {
   display: flex;
   gap: 0.8rem;
-  margin: 1rem 0 0.9rem;
+  max-width: 44rem;
+  margin: 1rem auto 0.9rem;
 }
 
 .hero-photo-band {
   position: relative;
-  display: flex;
-  gap: 0.8rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
   width: 100%;
   text-decoration: none;
-  overflow: hidden;
 }
 
 .hero-invite-image {
   display: block;
   width: 100%;
   min-width: 0;
-  flex: 1 1 0;
+  aspect-ratio: 4 / 5;
   height: auto;
   object-fit: cover;
+  object-position: center 42%;
   border-radius: 0;
+}
+
+.hero-invite-image--low {
+  object-position: center 78%;
 }
 
 .hero-order-btn {

@@ -154,7 +154,12 @@ function App() {
               <img
                 src="/images/cover-christmas-right.jpg"
                 alt="Raspberry Love cake with a red bow and a candle"
-                className="hero-invite-image"
+                className="hero-invite-image hero-invite-image--low"
+              />
+              <img
+                src="/images/cover-christmas-pair.jpg"
+                alt="Matcha Christmas Tree cake beside a pearl cake with a candle"
+                className="hero-invite-image hero-invite-image--low"
               />
               <span className="hero-order-btn">Order our holiday cakes now</span>
             </Link>
