@@ -108,6 +108,54 @@ function App() {
     { image: '/images/gallery-4.jpg', slug: 'tiramisu-cake', name: 'Tiramisu Cake' },
   ]
 
+  const holidayCakes = [
+    {
+      image: '/images/holiday-gallery-1.jpg',
+      slug: 'matcha-christmas-tree',
+      name: 'Matcha Christmas Tree and Pearl Princess cakes',
+    },
+    {
+      image: '/images/holiday-gallery-2.jpg',
+      slug: 'raspberry-love',
+      name: 'Raspberry Love and pearl cakes with candles',
+    },
+    {
+      image: '/images/holiday-gallery-3.jpg',
+      slug: 'matcha-christmas-tree',
+      name: 'Matcha Christmas Tree and Pearl Princess cakes',
+    },
+    {
+      image: '/images/holiday-gallery-4.jpg',
+      slug: 'raspberry-love',
+      name: 'Raspberry Love cake beside Strawberry Snow',
+    },
+    {
+      image: '/images/holiday-gallery-5.jpg',
+      slug: 'strawberry-snow',
+      name: 'Strawberry Snow cake with powdered strawberries and rosemary',
+    },
+    {
+      image: '/images/holiday-gallery-6.jpg',
+      slug: 'raspberry-love',
+      name: 'Raspberry Love cake with a red bow and a candle',
+    },
+    {
+      image: '/images/holiday-gallery-7.jpg',
+      slug: 'christmas-wreath',
+      name: 'Christmas Wreath cake with a gold star',
+    },
+    {
+      image: '/images/holiday-gallery-8.jpg',
+      slug: 'strawberry-snow',
+      name: 'Strawberry Snow cake at the marble counter',
+    },
+    {
+      image: '/images/holiday-gallery-9.jpg',
+      slug: 'raspberry-love',
+      name: 'Raspberry Love cake with a red ribbon and a candle',
+    },
+  ]
+
   return (
     <div className="site cover-page">
       <header className="topbar">
@@ -154,7 +202,7 @@ function App() {
               <img
                 src="/images/cover-christmas-right.jpg"
                 alt="Raspberry Love cake with a red bow and a candle"
-                className="hero-invite-image hero-invite-image--low"
+                className="hero-invite-image"
               />
               <span className="hero-order-btn">Order our holiday cakes now</span>
             </Link>
@@ -191,17 +239,18 @@ function App() {
 
       <section id="gallery" className="section">
         <div className="section-title-row">
-          <h2>Gallery</h2>
+          <h2>More of our holiday cakes</h2>
         </div>
-        <div className="masonry">
-          {gallery.map((item) => (
+        <div className="holiday-gallery">
+          {holidayCakes.map((item) => (
             <Link
               key={item.image}
               to={`/order/${item.slug}`}
-              className="masonry-item masonry-item-link"
-              style={{ '--photo': `url(${item.image})` }}
+              className="holiday-gallery-link"
               aria-label={`Order ${item.name}`}
-            />
+            >
+              <img src={item.image} alt={item.name} />
+            </Link>
           ))}
         </div>
       </section>

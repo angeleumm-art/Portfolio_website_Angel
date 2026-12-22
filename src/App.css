@@ -144,26 +144,21 @@
 
 .hero-photo-band {
   position: relative;
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 0.7rem;
+  display: flex;
+  gap: 0.8rem;
   width: 100%;
   text-decoration: none;
+  overflow: hidden;
 }
 
 .hero-invite-image {
   display: block;
   width: 100%;
   min-width: 0;
-  aspect-ratio: 4 / 5;
+  flex: 1 1 0;
   height: auto;
   object-fit: cover;
-  object-position: center 42%;
   border-radius: 0;
-}
-
-.hero-invite-image--low {
-  object-position: center 78%;
 }
 
 .hero-order-btn {
@@ -748,6 +743,39 @@
   .event-grid {
     grid-template-columns: 1fr;
   }
+}
+
+#gallery .section-title-row {
+  width: calc(100vw - 2cm);
+  margin-left: calc(50% - 50vw + 1cm);
+  margin-right: calc(50% - 50vw + 1cm);
+}
+
+.holiday-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  width: calc(100vw - 2cm);
+  margin-left: calc(50% - 50vw + 1cm);
+  margin-right: calc(50% - 50vw + 1cm);
+}
+
+.holiday-gallery-link {
+  display: block;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.holiday-gallery-link img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.holiday-gallery-link:hover img {
+  opacity: 0.92;
 }
 
 .masonry {
@@ -1705,6 +1733,10 @@
 
   .hero-collage {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .holiday-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .product-grid {
