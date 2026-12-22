@@ -1842,6 +1842,10 @@ body.cover-page .page-lower {
   margin-top: 0;
 }
 
+body.cover-page .hero {
+  padding-bottom: calc(1.2rem + 1cm);
+}
+
 body.cover-page .site-footer {
   background: var(--bg-deep);
   border-top-color: rgba(255, 228, 220, 0.22);
@@ -1858,7 +1862,7 @@ body.cover-page .pinterest-band {
   margin-top: -1.6rem;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
-  padding: calc(1.6rem + 1cm) calc(50vw - 50%) calc(1.6rem + 1cm);
+  padding: calc(1.6rem + 1cm) calc(50vw - 50%) calc(1.6rem + 2cm);
 }
 
 body.cover-page .pinterest-band .hero-actions {
