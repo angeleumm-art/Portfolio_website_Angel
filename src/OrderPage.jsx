@@ -101,6 +101,12 @@ function OrderPage() {
         : base.filter((cake) => getCakeCategories(cake).has(filter))
 
     const sorted = [...filtered].sort((a, b) => {
+      const aSeasonal = a.seasonal ? 0 : 1
+      const bSeasonal = b.seasonal ? 0 : 1
+      if (aSeasonal !== bSeasonal) return aSeasonal - bSeasonal
+      if (a.seasonal && b.seasonal) {
+        return (a.seasonalOrder || 0) - (b.seasonalOrder || 0)
+      }
       if (sort === 'best-sellers') {
         const aBest = a.bestSeller ? 0 : 1
         const bBest = b.bestSeller ? 0 : 1
@@ -204,7 +210,9 @@ function OrderPage() {
             const card = (
               <>
                 <div className="shop-image" style={{ '--photo': `url(${cake.image})` }}>
-                  {cake.bestSeller ? (
+                  {cake.seasonal ? (
+                    <span className="best-seller-tab">Seasonal</span>
+                  ) : cake.bestSeller ? (
                     <span className="best-seller-tab">Best Seller</span>
                   ) : null}
                 </div>

@@ -169,6 +169,8 @@ export const cakes = [
   },
   {
     slug: 'raspberry-love',
+    seasonal: true,
+    seasonalOrder: 1,
     name: 'Raspberry Love',
     detail: 'Classic sweet cream cake fully covered in fresh raspberries, tied with a red bow',
     price: 'from $130',
@@ -190,6 +192,8 @@ export const cakes = [
   },
   {
     slug: 'strawberry-snow',
+    seasonal: true,
+    seasonalOrder: 2,
     name: 'Strawberry Snow',
     detail: 'Soft cream cake with powdered strawberries and a rosemary wreath',
     price: 'from $130',
@@ -211,6 +215,8 @@ export const cakes = [
   },
   {
     slug: 'christmas-wreath',
+    seasonal: true,
+    seasonalOrder: 3,
     name: 'Christmas Wreath',
     detail: 'Classic sweet cream cake with a piped wreath, holiday sprinkles, and a star candle',
     price: 'from $130',
@@ -232,6 +238,8 @@ export const cakes = [
   },
   {
     slug: 'cashmere-christmas',
+    seasonal: true,
+    seasonalOrder: 4,
     name: 'Cashmere Christmas',
     detail: 'Classic sweet cream cake with vintage cashmere piping, red bows, and a Christmas tree',
     price: 'from $130',
@@ -257,6 +265,8 @@ export const cakes = [
   },
   {
     slug: 'matcha-christmas-tree',
+    seasonal: true,
+    seasonalOrder: 5,
     name: 'Matcha Christmas Tree',
     detail: 'Matcha soft cream cake with holiday sprinkles and a bow',
     price: 'from $130',
