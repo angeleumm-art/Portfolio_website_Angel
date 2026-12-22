@@ -8,8 +8,8 @@ import SiteFooter from './SiteFooter'
 import './App.css'
 
 const SIZES = [
-  { label: '6"', price: '$110' },
-  { label: '8"', price: '$160' },
+  { label: '6"', price: '$115' },
+  { label: '8"', price: '$165' },
 ]
 const FLAVORS = [
   'Vanilla',
