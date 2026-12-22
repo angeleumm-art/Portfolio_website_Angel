@@ -35,6 +35,10 @@ const CAKE_CREAMS = [
 const CAKE_CREAM_SLUGS = new Set(['raspberry-cupcakes'])
 const SHAPES = ['Round', 'Heart']
 
+function isVideoSrc(src) {
+  return /\.(mov|mp4|webm)$/i.test(String(src || ''))
+}
+
 function CakeCustomizePage() {
   const { slug } = useParams()
   const cake = getCakeBySlug(slug)
@@ -159,13 +163,27 @@ function CakeCustomizePage() {
       <div className="cake-customize">
         <div className="cake-customize-media">
           <div
-            className="cake-customize-photo"
-            style={{ '--photo': `url(${selectedPhoto})` }}
-            role="img"
-            aria-label={cake.name}
+            className={`cake-customize-photo${isVideoSrc(selectedPhoto) ? ' cake-customize-photo--video' : ''}`}
+            style={isVideoSrc(selectedPhoto) ? undefined : { '--photo': `url(${selectedPhoto})` }}
+            role={isVideoSrc(selectedPhoto) ? undefined : 'img'}
+            aria-label={isVideoSrc(selectedPhoto) ? undefined : cake.name}
           >
+            {isVideoSrc(selectedPhoto) ? (
+              <video
+                key={selectedPhoto}
+                src={selectedPhoto}
+                poster={cake.image}
+                controls
+                playsInline
+                autoPlay
+                muted
+                loop
+              >
+                Your browser does not support the video tag.
+              </video>
+            ) : null}
             {'photoCaption' in cake || Array.isArray(cake.photoCaptions) ? (
-              selectedPhotoCaption ? (
+              selectedPhotoCaption && !isVideoSrc(selectedPhoto) ? (
                 <span className="cake-photo-caption">{selectedPhotoCaption}</span>
               ) : null
             ) : (
@@ -180,9 +198,9 @@ function CakeCustomizePage() {
                 <button
                   key={photo}
                   type="button"
-                  className={`cake-photo-thumb${index === activePhoto ? ' is-active' : ''}`}
-                  style={{ '--photo': `url(${photo})` }}
-                  aria-label={`Show photo ${index + 1}`}
+                  className={`cake-photo-thumb${index === activePhoto ? ' is-active' : ''}${isVideoSrc(photo) ? ' cake-photo-thumb--video' : ''}`}
+                  style={{ '--photo': `url(${isVideoSrc(photo) ? cake.image : photo})` }}
+                  aria-label={isVideoSrc(photo) ? 'Play video' : `Show photo ${index + 1}`}
                   aria-pressed={index === activePhoto}
                   onClick={() => setActivePhoto(index)}
                 />

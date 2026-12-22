@@ -175,6 +175,14 @@ export const cakes = [
     detail: 'Classic sweet cream cake fully covered in fresh raspberries, tied with a red bow',
     price: 'from $150',
     image: '/images/cake-raspberry-love.jpg',
+    images: [
+      '/images/cake-raspberry-love.jpg',
+      '/images/cake-raspberry-love-2.jpg',
+      '/images/cake-raspberry-love-3.jpg',
+      '/images/cake-raspberry-love-4.jpg',
+      '/images/cake-raspberry-love-5.jpg',
+      '/videos/cake-raspberry-love.mp4',
+    ],
     photoCaption: 'Cake in photo shown is a 6" dome',
     sizes: [
       { label: '6"', price: '$150' },

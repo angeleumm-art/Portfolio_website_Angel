@@ -1079,6 +1079,18 @@
   border: 1px solid #efe3de;
 }
 
+.cake-customize-photo--video {
+  background-image: none;
+  overflow: hidden;
+}
+
+.cake-customize-photo--video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .cake-customize-media {
   display: grid;
   gap: 0.75rem;
@@ -1091,6 +1103,7 @@
 }
 
 .cake-photo-thumb {
+  position: relative;
   aspect-ratio: 1;
   padding: 0;
   border: 1px solid #efe3de;
@@ -1104,6 +1117,19 @@
 .cake-photo-thumb.is-active {
   border-color: #c4a39a;
   outline: 1px solid #c4a39a;
+}
+
+.cake-photo-thumb--video::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0.45rem 0 0.45rem 0.75rem;
+  border-color: transparent transparent transparent #ffffff;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
 }
 
 .cake-photo-caption {
