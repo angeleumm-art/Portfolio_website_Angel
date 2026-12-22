@@ -190,7 +190,7 @@
 
 .hero-actions {
   margin-top: 1.4rem;
-  margin-bottom: 2cm;
+  margin-bottom: 0.75rem;
   display: flex;
   gap: 0.8rem;
 }
@@ -242,7 +242,7 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 0.8rem;
-  margin-top: 0.6rem;
+  margin-top: 0;
   margin-bottom: 0;
   padding-bottom: 0;
 }
