@@ -291,7 +291,7 @@ export const cakes = [
     seasonal: true,
     seasonalOrder: 6,
     name: 'Frosty Pearl',
-    detail: 'Classic sweet cream cake with vintage swirl piping, pearl accents, and ruffled cream at the base',
+    detail: 'Classic sweet cream cake with pearls',
     price: 'from $135',
     image: '/images/cake-frosty-pearl.jpg',
     photoCaption: 'Cake in photo shown is a 6" round',
