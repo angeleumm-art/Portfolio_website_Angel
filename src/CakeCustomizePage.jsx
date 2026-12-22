@@ -103,7 +103,7 @@ function CakeCustomizePage() {
 
   function addToCart(event) {
     event.preventDefault()
-    if (!cake) return
+    if (!cake || cake.soldOut) return
     addItem({
       slug: cake.slug,
       name: cake.name,
@@ -336,8 +336,8 @@ function CakeCustomizePage() {
               </>
             ) : null}
 
-            <button type="submit" className="button primary">
-              Add To Cart
+            <button type="submit" className="button primary" disabled={Boolean(cake.soldOut)}>
+              {cake.soldOut ? 'Sold Out' : 'Add To Cart'}
             </button>
             {addedNote ? <p className="inquiry-status">{addedNote}</p> : null}
             <p className="inquiry-hint">

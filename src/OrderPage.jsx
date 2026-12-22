@@ -10,6 +10,7 @@ const HIDDEN_ORDER_SLUGS = new Set(['soft-cream-cake', 'floral-cake', 'vintage-c
 
 const FILTERS = [
   { value: 'all', label: 'All' },
+  { value: 'seasonal', label: 'Seasonal' },
   { value: 'soft-cream', label: 'Soft Cream' },
   { value: 'classic', label: 'Classic Sweet Cream' },
   { value: 'floral', label: 'Floral' },
@@ -33,6 +34,7 @@ function getCakeCategories(cake) {
   const categories = new Set()
 
   if (cake.giftCard || cake.slug === 'gift-card') categories.add('gift-cards')
+  if (cake.seasonal) categories.add('seasonal')
   if (cake.eventsOnly) categories.add('events')
   if (name.includes('cupcake') || detail.includes('cupcake')) categories.add('cupcakes')
   if (name.includes('matcha') || detail.includes('matcha')) categories.add('matcha')
@@ -135,14 +137,17 @@ function OrderPage() {
       return 0
     })
 
+    let ordered = sorted
     // Keep gift card at the end unless filtering to gift cards only
     if (filter !== 'gift-cards') {
-      const gifts = sorted.filter((cake) => cake.slug === 'gift-card')
-      const rest = sorted.filter((cake) => cake.slug !== 'gift-card')
-      return [...rest, ...gifts]
+      const gifts = ordered.filter((cake) => cake.slug === 'gift-card')
+      const rest = ordered.filter((cake) => cake.slug !== 'gift-card')
+      ordered = [...rest, ...gifts]
     }
 
-    return sorted
+    const soldOut = ordered.filter((cake) => cake.soldOut)
+    const available = ordered.filter((cake) => !cake.soldOut)
+    return [...available, ...soldOut]
   }, [filter, sort])
 
   return (
@@ -207,10 +212,13 @@ function OrderPage() {
         <div className="shop-grid">
           {visibleCakes.map((cake) => {
             const isEventsOnly = Boolean(cake.eventsOnly)
+            const isSoldOut = Boolean(cake.soldOut)
             const card = (
               <>
                 <div className="shop-image" style={{ '--photo': `url(${cake.image})` }}>
-                  {cake.seasonal ? (
+                  {isSoldOut ? (
+                    <span className="best-seller-tab sold-out-tab">Sold Out</span>
+                  ) : cake.seasonal ? (
                     <span className="best-seller-tab">Seasonal</span>
                   ) : cake.bestSeller ? (
                     <span className="best-seller-tab">Best Seller</span>
@@ -222,7 +230,9 @@ function OrderPage() {
                   {cake.note ? <p className="shop-inspo-note">{cake.note}</p> : null}
                   <div className="shop-row">
                     <span className="shop-price">{cake.price}</span>
-                    {isEventsOnly ? (
+                    {isSoldOut ? (
+                      <span className="shop-note">sold out</span>
+                    ) : isEventsOnly ? (
                       <span className="shop-note">only available for events</span>
                     ) : (
                       <span className="button primary small">Order</span>
@@ -231,6 +241,18 @@ function OrderPage() {
                 </div>
               </>
             )
+
+            if (isSoldOut) {
+              return (
+                <article
+                  key={cake.slug}
+                  className="shop-card shop-card--sold-out"
+                  aria-label={`${cake.name}, sold out`}
+                >
+                  {card}
+                </article>
+              )
+            }
 
             if (isEventsOnly) {
               return (

@@ -11,6 +11,21 @@ function App() {
     return () => document.body.classList.remove('cover-page')
   }, [])
 
+  const pinterestPhotos = [
+    { image: '/images/cake-whimsy-lily.jpg', slug: 'whimsy-lily', name: 'Whimsy Lily' },
+    {
+      image: '/images/cake-vintage-raspberry.jpg',
+      slug: 'vintage-raspberry',
+      name: 'Vintage Raspberry',
+    },
+    { image: '/images/cake-spring-florals.jpg', slug: 'spring-florals', name: 'Spring Florals' },
+    {
+      image: '/images/cake-strawberry-matcha.jpg',
+      slug: 'strawberry-matcha',
+      name: 'Strawberry Matcha',
+    },
+  ]
+
   const holidayCakes = [
     {
       image: '/images/holiday-gallery-2.jpg',
@@ -127,6 +142,18 @@ function App() {
           Start Custom Order
         </Link>
       </div>
+
+      <section className="hero-collage" aria-label="Photo highlights">
+        {pinterestPhotos.map((item, index) => (
+          <Link
+            key={item.image}
+            to={`/order/${item.slug}`}
+            className={`pin pin-${index + 1} pin-link`}
+            style={{ '--photo': `url(${item.image})` }}
+            aria-label={`Order ${item.name}`}
+          />
+        ))}
+      </section>
 
       <section id="gallery" className="section">
         <div className="section-title-row">

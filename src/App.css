@@ -745,7 +745,7 @@
 }
 
 #gallery.section {
-  padding-top: 0;
+  padding-top: 2cm;
 }
 
 #gallery .section-title-row {
@@ -1232,6 +1232,11 @@
   font: inherit;
 }
 
+.cake-options .button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
 .inquiry-hint {
   margin: 0.35rem 0 0;
   font-size: 0.88rem;
@@ -1547,6 +1552,16 @@
   text-transform: uppercase;
   line-height: 1.2;
   box-shadow: 0 1px 4px rgba(47, 37, 34, 0.18);
+}
+
+.sold-out-tab {
+  background: #5d585b;
+  color: #f7f1ea;
+}
+
+.shop-card--sold-out .shop-image {
+  filter: grayscale(0.25);
+  opacity: 0.88;
 }
 
 .shop-copy {

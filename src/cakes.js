@@ -331,6 +331,7 @@ export const cakes = [
   },
   {
     slug: 'pearl-princess',
+    bestSeller: true,
     name: 'Pearl Princess',
     detail: 'Soft cream cake with ivory orchids, garden roses, pearl accents, and scattered petals',
     price: 'from $135',
@@ -401,7 +402,7 @@ export const cakes = [
   },
   {
     slug: 'pink-lily',
-    bestSeller: true,
+    soldOut: true,
     name: 'Pink Lily',
     detail: 'Soft cream cake topped with a pink lily and pearls in assorted sizes',
     price: 'from $130',
