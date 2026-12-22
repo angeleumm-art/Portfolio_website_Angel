@@ -51,6 +51,10 @@ function CakeCustomizePage() {
 
   useEffect(() => {
     setActivePhoto(0)
+    const nextCake = getCakeBySlug(slug)
+    if (nextCake?.flavors?.length) setFlavor(nextCake.flavors[0])
+    if (nextCake?.fillings?.length) setFilling(nextCake.fillings[0])
+    if (nextCake?.shapes?.length) setShape(nextCake.shapes[0])
   }, [slug])
 
   const sizes = cake?.sizes?.length ? cake.sizes : SIZES

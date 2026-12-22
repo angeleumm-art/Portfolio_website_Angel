@@ -56,6 +56,16 @@ function App() {
       name: 'Christmas Wreath',
     },
     {
+      image: '/images/cake-cashmere-christmas.jpg',
+      slug: 'cashmere-christmas',
+      name: 'Cashmere Christmas',
+    },
+    {
+      image: '/images/cake-matcha-christmas-tree.jpg',
+      slug: 'matcha-christmas-tree',
+      name: 'Matcha Christmas Tree',
+    },
+    {
       image: '/images/cake-spring-anthuriums.jpg',
       slug: 'spring-anthuriums',
       name: 'Spring Anthuriums',
